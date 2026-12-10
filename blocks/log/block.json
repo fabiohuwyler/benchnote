@@ -1,0 +1,17 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "benchnote/log",
+	"title": "Project log",
+	"category": "theme",
+	"icon": "backup",
+	"description": "How the project evolved, as a timeline of dated entries.",
+	"textdomain": "benchnote",
+	"usesContext": [ "postId", "postType" ],
+	"attributes": {
+		"newestFirst": { "type": "boolean", "default": false }
+	},
+	"supports": { "html": false, "align": [ "wide" ], "spacing": { "margin": true, "padding": true }, "typography": { "fontSize": true } },
+	"editorScript": "benchnote-blocks",
+	"style": "benchnote-style"
+}

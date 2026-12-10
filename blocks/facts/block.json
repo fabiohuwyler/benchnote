@@ -1,0 +1,17 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "benchnote/facts",
+	"title": "Project facts",
+	"category": "theme",
+	"icon": "list-view",
+	"description": "Period, status, role, tools and links of a project, side by side.",
+	"textdomain": "benchnote",
+	"usesContext": [ "postId", "postType" ],
+	"attributes": {
+		"fields": { "type": "array", "default": [ "period", "status", "role", "tools", "links" ] }
+	},
+	"supports": { "html": false, "align": [ "wide", "full" ], "spacing": { "margin": true, "padding": true }, "typography": { "fontSize": true }, "color": { "text": true, "background": true } },
+	"editorScript": "benchnote-blocks",
+	"style": "benchnote-style"
+}

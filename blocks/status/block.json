@@ -1,0 +1,14 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "benchnote/status",
+	"title": "Project status",
+	"category": "theme",
+	"icon": "flag",
+	"description": "A small badge: Idea, Building, Shipped or Retired.",
+	"textdomain": "benchnote",
+	"usesContext": [ "postId", "postType" ],
+	"supports": { "html": false, "spacing": { "margin": true }, "typography": { "fontSize": true } },
+	"editorScript": "benchnote-blocks",
+	"style": "benchnote-style"
+}
